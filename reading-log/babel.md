@@ -6,3 +6,5 @@ Has a bit of a Harry Potter vibe so far. Boy has magical talent, gets "adopted" 
 school to further themselves and meets friends. 
 
 The magic around silver is interesting. All in all, I'm enjoying it so far.
+
+Hmmm seen with Robin and Ramy looking over Oxford makes me think their relationship might be more than friends...
